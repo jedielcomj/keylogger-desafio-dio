@@ -1,0 +1,18 @@
+# Arquivos gerados pelo teste do keylogger: contêm texto real digitado
+# (inclusive mensagens pessoais). Nunca publicar.
+log.txt
+registro_teclas.txt
+meu_teste.txt
+
+# Pasta de laboratório com dados fictícios "confidenciais" (senha, etc.)
+test_files/
+
+# Chave de criptografia e scripts do exercício de ransomware (não publicar)
+chave.key
+ransomware.py
+ransoware.py
+descriptografar.py
+
+# Python
+__pycache__/
+*.pyc
